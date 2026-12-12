@@ -1,13 +1,13 @@
-redoing this cuz it looks ugly:/
+<p align="center">redoing when I have time this cuz it looks ugly :/
+  
+![](https://komarev.com/ghpvc/?username=PIanetIords&label=🌈&color=D588F0)
 
-[](https://komarev.com/ghpvc/?username=PIanetIords&label=🌈&color=D588F0)
-
-[𝗔𝘁𝗮𝗕𝗼𝗼𝗸](https://camryn.atabook.org/), [𝗦𝘁𝗿𝗮𝘄𝗣𝗮𝗴𝗲](https://rapidcamryn.straw.page),[𝗙𝗹𝘂𝗳𝗳𝗹𝗲](https://fluffle.cc/pridesduo).
+[𝗔𝘁𝗮𝗕𝗼𝗼𝗸](https://camryn.atabook.org/), [𝗦𝘁𝗿𝗮𝘄𝗣𝗮𝗴𝗲](https://rapidcamryn.straw.page), [𝗙𝗹𝘂𝗳𝗳𝗹𝗲](https://fluffle.cc/pridesduo).
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31a6d63tdpsherhdthoqwugqwsxm&cover_image=false&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff0000&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
 <img width="909" height="498" alt="1000169956" src="https://github.com/user-attachments/assets/8264d623-9cca-4ba8-94d3-6d3426417a01" />
-<p align="center">Art by @raivings hi</p>
+<p align="center">Art by @raivings hi :-3</p>
 
 <!--
 **maapicc/Maapicc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
