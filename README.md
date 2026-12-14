@@ -2,7 +2,7 @@
   
 ![](https://komarev.com/ghpvc/?username=PIanetIords&label=🌈&color=D588F0)
 
-[𝗔𝘁𝗮𝗕𝗼𝗼𝗸](https://camryn.atabook.org/), [𝗦𝘁𝗿𝗮𝘄𝗣𝗮𝗴𝗲](https://rapidcamryn.straw.page), [𝗙𝗹𝘂𝗳𝗳𝗹𝗲](https://fluffle.cc/pridesduo).
+[𝗔𝘁𝗮𝗕𝗼𝗼𝗸](https://camryn.atabook.org/), [𝗦𝘁𝗿𝗮𝘄𝗣𝗮𝗴𝗲](https://rapidcamryn.straw.page), [𝗙𝗹𝘂𝗳𝗳𝗹𝗲](https://fluffle.cc/mapiccs).
 
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31a6d63tdpsherhdthoqwugqwsxm&cover_image=false&theme=natemoo-re&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=ff0000&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 
